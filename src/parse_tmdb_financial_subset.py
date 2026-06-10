@@ -7,8 +7,25 @@ import re
 from pathlib import Path
 
 
-DEFAULT_INPUT = Path(__file__).resolve().parents[1] / "data" / "tmdb_200k_movies.csv"
-DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "data" / "parsed_tmdb_7k_financial_raw"
+DEFAULT_INPUT = Path(__file__).resolve().parents[1] / "data" / "Tmdb_11k.csv"
+DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "data" / "parsed_tmdb_11k_financial_raw"
+REQUIRED_COLUMNS = {
+    "id",
+    "title",
+    "release_year",
+    "runtime",
+    "original_language",
+    "genre",
+    "director",
+    "main_production_company",
+    "top_cast",
+    "average_rating",
+    "num_votes",
+    "budget",
+    "revenue",
+    "popularity",
+    "overview",
+}
 
 
 def clean_text(value):
@@ -143,6 +160,10 @@ def parse_financial_subset(input_path, output_dir, limit=None):
             "w", newline="", encoding="utf-8"
         ) as subset_handle:
             reader = csv.DictReader(input_handle)
+            missing_columns = sorted(REQUIRED_COLUMNS - set(reader.fieldnames or []))
+            if missing_columns:
+                raise ValueError(f"Input CSV is missing required columns: {', '.join(missing_columns)}")
+
             subset_writer = csv.DictWriter(subset_handle, fieldnames=reader.fieldnames)
             subset_writer.writeheader()
 
@@ -253,7 +274,7 @@ def parse_financial_subset(input_path, output_dir, limit=None):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Filter TMDB flat CSV to movies with budget > 0 and revenue > 0, then parse raw star-schema CSVs."
+        description="Parse the TMDb 11k financial CSV into normalized raw tables for the dbt BigQuery pipeline."
     )
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT)

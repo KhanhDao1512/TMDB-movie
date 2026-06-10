@@ -1,10 +1,12 @@
 pandas
 numpy
-streamlit
-scikit-learn
 scipy
 matplotlib
 seaborn
 jupyter
+requests
+google-cloud-bigquery
+missingno
+statsmodels
 dbt-core
 dbt-bigquery
