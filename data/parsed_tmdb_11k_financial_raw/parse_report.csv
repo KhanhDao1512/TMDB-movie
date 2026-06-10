@@ -1,0 +1,10 @@
+metric,value
+input_rows,11163
+skipped_missing_movie_id,0
+skipped_incomplete_financials,0
+movie_rows,11163
+genre_rows,28570
+company_rows,11048
+director_rows,11163
+cast_rows,55636
+crew_rows,11163

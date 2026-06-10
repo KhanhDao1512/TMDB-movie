@@ -1,0 +1,10 @@
+pandas
+numpy
+streamlit
+scikit-learn
+scipy
+matplotlib
+seaborn
+jupyter
+dbt-core
+dbt-bigquery

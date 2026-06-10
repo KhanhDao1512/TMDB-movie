@@ -1,0 +1,81 @@
+[0m21:13:31.370406 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 21:13:31.464640 | 16ee5323-d555-4b59-8a7f-42a98b734008 ==============================
+[0m21:13:31.464640 [info ] [MainThread]: Running with dbt=1.10.8
+[0m21:13:31.464640 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt init dbt_modeling', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m21:13:31.495131 [debug] [MainThread]: Starter project path: D:\Anaconda\Lib\site-packages\dbt\include\starter_project
+[0m21:13:31.521917 [info ] [MainThread]: 
+Your new dbt project "dbt_modeling" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:13:31.524206 [info ] [MainThread]: Setting up your profile.
+[0m21:22:44.257866 [info ] [MainThread]: Profile dbt_modeling written to C:\Users\User\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m21:22:44.680554 [debug] [MainThread]: Command `dbt init` succeeded at 21:22:44.673260 after 553.39 seconds
+[0m21:22:44.721155 [debug] [MainThread]: Flushing usage events
+[0m21:24:33.197742 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 21:24:33.580825 | c20a35ae-7805-48eb-bed3-3e5dd68158d1 ==============================
+[0m21:24:33.580825 [info ] [MainThread]: Running with dbt=1.10.8
+[0m21:24:33.580825 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m21:24:33.789034 [info ] [MainThread]: dbt version: 1.10.8
+[0m21:24:33.793987 [info ] [MainThread]: python version: 3.12.7
+[0m21:24:33.797271 [info ] [MainThread]: python path: D:\Anaconda\python.exe
+[0m21:24:33.799866 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:25:07.481972 [info ] [MainThread]: Using profiles dir at C:\Users\User\.dbt
+[0m21:25:07.481972 [info ] [MainThread]: Using profiles.yml file at C:\Users\User\.dbt\profiles.yml
+[0m21:25:07.481972 [info ] [MainThread]: Using dbt_project.yml file at D:\Ds108\Project\dbt_project.yml
+[0m21:25:07.481972 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m21:25:07.481972 [debug] [MainThread]: Command `dbt debug` failed at 21:25:07.481972 after 34.78 seconds
+[0m21:25:07.481972 [debug] [MainThread]: Flushing usage events
+[0m21:25:55.896801 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 21:25:56.091820 | c644d876-bf40-4228-86f5-da2f0e8fc276 ==============================
+[0m21:25:56.091820 [info ] [MainThread]: Running with dbt=1.10.8
+[0m21:25:56.091820 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m21:25:56.162816 [info ] [MainThread]: dbt version: 1.10.8
+[0m21:25:56.165324 [info ] [MainThread]: python version: 3.12.7
+[0m21:25:56.165324 [info ] [MainThread]: python path: D:\Anaconda\python.exe
+[0m21:25:56.165324 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:26:09.896694 [info ] [MainThread]: Using profiles dir at C:\Users\User\.dbt
+[0m21:26:09.905502 [info ] [MainThread]: Using profiles.yml file at C:\Users\User\.dbt\profiles.yml
+[0m21:26:09.905502 [info ] [MainThread]: Using dbt_project.yml file at D:\Ds108\Project\dbt_project.yml
+[0m21:26:09.905502 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m21:26:09.907817 [debug] [MainThread]: Command `dbt debug` failed at 21:26:09.907817 after 14.11 seconds
+[0m21:26:09.907817 [debug] [MainThread]: Flushing usage events
+[0m21:30:15.509144 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 21:30:15.979077 | d0f77dbb-013a-43a1-b9b8-3069aaf14932 ==============================
+[0m21:30:15.979077 [info ] [MainThread]: Running with dbt=1.10.8
+[0m21:30:15.979077 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\User\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m21:30:16.061660 [info ] [MainThread]: dbt version: 1.10.8
+[0m21:30:16.061660 [info ] [MainThread]: python version: 3.12.7
+[0m21:30:16.061660 [info ] [MainThread]: python path: D:\Anaconda\python.exe
+[0m21:30:16.061660 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:30:45.362274 [info ] [MainThread]: Using profiles dir at C:\Users\User\.dbt
+[0m21:30:45.371042 [info ] [MainThread]: Using profiles.yml file at C:\Users\User\.dbt\profiles.yml
+[0m21:30:45.371042 [info ] [MainThread]: Using dbt_project.yml file at D:\Ds108\Project\dbt_project.yml
+[0m21:30:45.371042 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m21:30:45.371042 [debug] [MainThread]: Command `dbt debug` failed at 21:30:45.371042 after 29.98 seconds
+[0m21:30:45.375693 [debug] [MainThread]: Flushing usage events

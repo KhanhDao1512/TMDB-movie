@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: movie_raw
+    database: adroit-coral-493104-s6
+    schema: raw_movie_11k_financial
+    tables:
+      - name: raw_movies
+      - name: raw_movie_genres
+      - name: raw_movie_companies
+      - name: raw_movie_directors
+      - name: raw_movie_cast
+      - name: raw_movie_crew
